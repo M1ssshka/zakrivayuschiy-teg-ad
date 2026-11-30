@@ -1,1 +1,1 @@
-https://github.com/M1ssshka/zakrivayuschiy-teg-ad
+https://m1ssshka.github.io/zakrivayuschiy-teg-ad/
